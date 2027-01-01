@@ -350,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/NayanSadariya/My_Leets/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/NayanSadariya/My_Leets/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/NayanSadariya/My_Leets/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/NayanSadariya/My_Leets/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -801,4 +802,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NayanSadariya/My_Leets/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/NayanSadariya/My_Leets/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
